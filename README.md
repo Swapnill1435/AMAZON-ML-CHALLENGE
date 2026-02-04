@@ -82,7 +82,7 @@ TfidfVectorizer(
 )
 ---
 
-### 4️⃣ IPQ (Item Pack Quantity) Feature Engineering
+## 4️⃣ IPQ (Item Pack Quantity) Feature Engineering
 
 A custom regex-based function extracts numeric quantity information from product text.
 
